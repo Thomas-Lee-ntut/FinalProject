@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\USER\Desktop\高階程式語言程式碼\FinalProject\code\code\main.c(14,8): warning C4101: 'Usermode': 未參考的區域變數
+  code.vcxproj -> C:\Users\USER\Desktop\高階程式語言程式碼\FinalProject\code\x64\Debug\code.exe
